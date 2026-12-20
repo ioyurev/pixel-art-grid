@@ -1,0 +1,33 @@
+{
+  "title": "Pixel Art Grid — веб-приложение генерации схем вышивания из пиксель-арта",
+  "always_ignore": [
+    ".gitignore",
+    ".github/**",
+    "CLAUDE.md"
+  ],
+  "priority_patterns": [
+    "AGENTS.md",
+    "README.md",
+    "index.html",
+    "app.js"
+  ],
+  "categories": [
+    {
+      "id": "webapp",
+      "title": "Pixel-Art-Grid: документация и веб-приложение",
+      "patterns": [
+        "AGENTS.md",
+        "README.md",
+        "index.html",
+        "app.js",
+        "style.css"
+      ],
+      "default": false,
+      "description": "Статическое веб-приложение (HTML5/CSS3/JS ES6+) для преобразования пиксель-арта в размеченную схему с палитрой и экспортом SVG/PNG",
+      "tags": [
+        "project",
+        "programming"
+      ]
+    }
+  ]
+}
